@@ -1,0 +1,49 @@
+vendor_id,vendor_name,service_type,category,tier,locations_served,primary_location
+catering_indian_basic_1,Home Style Caterers,catering,indian,basic,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+catering_indian_basic_2,Simple Bites,catering,indian,basic,"Navi Mumbai, Thane",Navi Mumbai
+catering_indian_standard_1,Taste of India,catering,indian,standard,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+catering_indian_standard_2,Royal Caterers,catering,indian,standard,"South Mumbai, Central Mumbai",South Mumbai
+catering_indian_premium_1,Elite Catering Co.,catering,indian,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+catering_indian_premium_2,Fine Dining Express,catering,indian,premium,"Central Mumbai, South Mumbai",Central Mumbai
+catering_indian_basic_3,Spice Route Caterers,catering,indian,basic,"Thane, Kalyan, Dombivli",Thane
+catering_continental_basic_2,Urban Continental,catering,continental,basic,"Navi Mumbai, Thane, Kalyan",Navi Mumbai
+catering_indian_standard_3,Flavors of Mumbai,catering,indian,standard,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+decor_traditional_basic_1,Traditional Touch,decor,traditional,basic,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+decor_traditional_standard_1,Cultural Decor,decor,traditional,standard,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+decor_traditional_premium_1,Luxury Traditional,decor,traditional,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+decor_modern_basic_1,Simple Modern,decor,modern,basic,"Navi Mumbai, Thane, Kalyan",Navi Mumbai
+decor_modern_standard_1,Modern Elegance,decor,modern,standard,"Central Mumbai, South Mumbai",Central Mumbai
+decor_modern_premium_1,Luxury Modern,decor,modern,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane",Central Mumbai
+decor_traditional_basic_2,Heritage Decorators,decor,traditional,basic,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+decor_modern_basic_2,City Modern Decor,decor,modern,basic,"Central Mumbai, Kalyan, Dombivli",Central Mumbai
+decor_traditional_standard_2,Classic Events,decor,traditional,standard,"Central Mumbai, South Mumbai, Navi Mumbai, Thane",Central Mumbai
+photo_wedding_basic_1,Wedding Clicks,photography,wedding,basic,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+photo_wedding_standard_1,Wedding Moments,photography,wedding,standard,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+photo_wedding_premium_1,Luxury Wedding Pro,photography,wedding,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+photo_wedding_basic_2,Memories Studio,photography,wedding,basic,"Navi Mumbai, Thane, Kalyan",Navi Mumbai
+photo_event_basic_1,Event Clicks,photography,event,basic,"Navi Mumbai, Thane, Kalyan",Navi Mumbai
+photo_event_standard_1,Capture Moments,photography,event,standard,"Central Mumbai, South Mumbai",Central Mumbai
+photo_event_premium_1,Studio Pro,photography,event,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane",Central Mumbai
+photo_event_basic_2,Event Lens,photography,event,basic,"Central Mumbai, South Mumbai, Dombivli",Central Mumbai
+photo_wedding_standard_2,Shutter Bliss,photography,wedding,standard,"South Mumbai, Navi Mumbai, Thane, Kalyan",South Mumbai
+entertainment_dj_basic_1,Local DJ,entertainment,dj,basic,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+entertainment_dj_standard_1,Rhythm & Beats,entertainment,dj,standard,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+entertainment_dj_premium_1,Elite DJ Pro,entertainment,dj,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+entertainment_liveband_basic_1,Simple Sounds,entertainment,liveband,basic,"Navi Mumbai, Thane, Kalyan",Navi Mumbai
+entertainment_liveband_standard_1,Melody Makers,entertainment,liveband,standard,"Central Mumbai, South Mumbai",Central Mumbai
+entertainment_liveband_premium_1,Live Band Express,entertainment,liveband,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane",Central Mumbai
+other_makeup_basic_1,Basic Makeup,other,makeup,basic,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+other_makeup_standard_1,Glamour Studio,other,makeup,standard,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+other_makeup_premium_1,Luxury Makeup,other,makeup,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+other_mehndi_basic_1,Simple Mehndi,other,mehndi,basic,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+other_mehndi_standard_1,Artistic Mehndi,other,mehndi,standard,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+other_mehndi_premium_1,Luxury Mehndi Art,other,mehndi,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+other_transport_basic_1,Simple Transport,other,transport,basic,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+other_transport_standard_1,Comfort Transport,other,transport,standard,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+other_transport_premium_1,Luxury Transport,other,transport,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+other_security_basic_1,Basic Security,other,security,basic,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+other_security_standard_1,Professional Security,other,security,standard,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+other_security_premium_1,Elite Security,other,security,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai
+other_planning_basic_1,Basic Planning,other,planning,basic,"Central Mumbai, South Mumbai, Navi Mumbai",Central Mumbai
+other_planning_standard_1,Professional Planning,other,planning,standard,"South Mumbai, Navi Mumbai, Thane",South Mumbai
+other_planning_premium_1,Luxury Planning,other,planning,premium,"Central Mumbai, South Mumbai, Navi Mumbai, Thane, Kalyan, Dombivli",Central Mumbai 

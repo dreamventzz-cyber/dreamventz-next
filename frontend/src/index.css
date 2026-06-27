@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  /* Light mode as default */
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+/* ============================================
+   Text Visibility Improvements
+   Override light gray text colors with black
+   for better readability. Footer is excluded
+   as it has a dark background.
+   ============================================ */
+@layer components {
+
+  /* Make gray text pure black for maximum visibility in light mode */
+  .text-gray-400:not(footer *):not(.footer *):not(.dark *),
+  .text-gray-500:not(footer *):not(.footer *):not(.dark *),
+  .text-gray-600:not(footer *):not(.footer *):not(.dark *),
+  .text-gray-700:not(footer *):not(.footer *):not(.dark *) {
+    color: #000000 !important;
+    /* Pure black */
+  }
+
+  /* Dark mode text colors */
+  .dark .text-gray-400:not(footer *):not(.footer *),
+  .dark .text-gray-500:not(footer *):not(.footer *),
+  .dark .text-gray-600:not(footer *):not(.footer *),
+  .dark .text-gray-700:not(footer *):not(.footer *) {
+    color: #d1d5db !important;
+    /* Light gray for dark mode */
+  }
+}
+
+body {
+  background-color: white;
+  color: #000000;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark body,
+html.dark body {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+/* ============================================
+   Global Dark Mode Background & Text Overrides
+   Instantly adapts light-themed components to dark theme
+   ============================================ */
+html.dark .bg-white {
+  background-color: #1e293b !important; /* Card background */
+}
+
+html.dark .bg-slate-50,
+html.dark .bg-gray-50,
+html.dark .bg-zinc-50,
+html.dark .bg-neutral-50 {
+  background-color: #0f172a !important; /* Page background */
+}
+
+html.dark .bg-slate-100,
+html.dark .bg-gray-100,
+html.dark .bg-zinc-100,
+html.dark .bg-neutral-100 {
+  background-color: #1e293b !important; /* Standard panel / sub-card */
+}
+
+html.dark .bg-slate-200,
+html.dark .bg-gray-200,
+html.dark .bg-zinc-200 {
+  background-color: #334155 !important; /* Elevated/highlighted background */
+}
+
+/* Borders & Dividers in dark mode */
+html.dark .border-gray-100,
+html.dark .border-gray-200,
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-zinc-100,
+html.dark .border-zinc-200 {
+  border-color: #334155 !important;
+}
+
+html.dark .divide-gray-100,
+html.dark .divide-gray-200,
+html.dark .divide-slate-100,
+html.dark .divide-slate-200 {
+  border-color: #334155 !important;
+}
+
+/* Dark text elements made readable in dark mode */
+html.dark .text-gray-900,
+html.dark .text-slate-900,
+html.dark .text-zinc-900,
+html.dark .text-neutral-900,
+html.dark .text-black,
+html.dark .text-gray-800,
+html.dark .text-slate-800,
+html.dark .text-zinc-800,
+html.dark .text-neutral-800,
+html.dark .text-gray-700,
+html.dark .text-slate-700,
+html.dark .text-zinc-700,
+html.dark .text-neutral-700 {
+  color: #f1f5f9 !important; /* slate-100 (high contrast text) */
+}
+
+/* Secondary dark text elements */
+html.dark .text-gray-600,
+html.dark .text-slate-600,
+html.dark .text-zinc-600,
+html.dark .text-neutral-600 {
+  color: #cbd5e1 !important; /* slate-300 (secondary text) */
+}
+
+.hide-scrollbar {
+  overflow-x: auto;
+  /* Allow horizontal scrolling */
+  overflow-y: hidden;
+  /* Hide vertical scrollbar if present */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+  /* For Chrome, Safari, and Opera */
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  /* For Internet Explorer and Edge */
+  scrollbar-width: none;
+  /* For Firefox */
+}
+
+body,
+html {
+  overflow-x: hidden;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card-animate:hover {
+  transform: scale(1.1) rotate(1deg);
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+border: 2px solid rgba(11, 113, 185, 0.5); /* Light blue glow */
+
+  transition: all 0.5s ease;
+}
+
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+input {
+  outline: none;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Scrollbar hide utility */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

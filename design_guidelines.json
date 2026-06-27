@@ -1,0 +1,152 @@
+{
+  "project_name": "DreamVentz Redesign",
+  "theme": "light",
+  "archetype": "Archetype 5 (Luxury) - Modified Light/Dark Hybrid",
+  "design_philosophy": "Premium startup-quality luxury SaaS. Editorial elegance mixed with structural precision.",
+  "typography": {
+    "font_pairings": {
+      "headings": {
+        "family": "Cormorant Garamond, serif",
+        "weights": [300, 400, 600, 700],
+        "usage": "H1, H2, H3, large display quotes"
+      },
+      "body": {
+        "family": "Manrope, sans-serif",
+        "weights": [300, 400, 500, 600],
+        "usage": "Paragraphs, labels, button text, utility text"
+      }
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-none",
+      "h2": "text-4xl sm:text-5xl tracking-tight leading-tight",
+      "h3": "text-2xl sm:text-3xl leading-snug",
+      "h4": "text-lg sm:text-xl font-semibold tracking-wide uppercase",
+      "body_base": "text-base leading-relaxed tracking-wide",
+      "body_small": "text-sm leading-relaxed",
+      "overline": "text-xs tracking-[0.2em] uppercase"
+    }
+  },
+  "colors": {
+    "brand": {
+      "gold": "#C9A84C",
+      "gold_hover": "#B3923E",
+      "navy": "#001B44",
+      "navy_dark": "#00102A",
+      "royal_blue": "#0B71B9"
+    },
+    "background": {
+      "light": "#FAF9F6",
+      "light_secondary": "#F3F0EA",
+      "dark": "#0f172a",
+      "dark_secondary": "#070F1C"
+    },
+    "text": {
+      "on_light": "#0f172a",
+      "on_light_muted": "#475569",
+      "on_dark": "#FAF9F6",
+      "on_dark_muted": "#94a3b8"
+    },
+    "borders": {
+      "light": "#E2E8F0",
+      "dark": "#1e293b",
+      "gold_subtle": "rgba(201, 168, 76, 0.3)"
+    }
+  },
+  "css_variables": {
+    ":root": {
+      "--background": "45 29% 97%",
+      "--foreground": "222 47% 11%",
+      "--primary": "44 55% 54%",
+      "--primary-foreground": "222 47% 11%",
+      "--secondary": "216 100% 13%",
+      "--secondary-foreground": "45 29% 97%",
+      "--accent": "205 89% 38%",
+      "--accent-foreground": "45 29% 97%",
+      "--border": "214 32% 91%",
+      "--muted": "210 40% 96%",
+      "--muted-foreground": "215 16% 47%"
+    },
+    ".dark": {
+      "--background": "222 47% 11%",
+      "--foreground": "45 29% 97%",
+      "--primary": "44 55% 54%",
+      "--primary-foreground": "222 47% 11%",
+      "--secondary": "216 100% 13%",
+      "--secondary-foreground": "45 29% 97%",
+      "--accent": "205 89% 38%",
+      "--accent-foreground": "45 29% 97%",
+      "--border": "217 33% 17%",
+      "--muted": "217 33% 17%",
+      "--muted-foreground": "215 20% 65%"
+    }
+  },
+  "spacing": {
+    "section_padding": "py-24 md:py-32",
+    "container": "px-6 md:px-12 max-w-7xl mx-auto",
+    "element_gap": "gap-6 md:gap-8",
+    "bento_gap": "gap-4 md:gap-8"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#C9A84C] text-[#001B44] font-semibold px-8 py-4 rounded-none hover:bg-[#B3923E] transition-colors duration-300",
+      "secondary": "bg-transparent border border-[#001B44] text-[#001B44] font-semibold px-8 py-4 rounded-none hover:bg-[#001B44] hover:text-[#FAF9F6] transition-colors duration-300 dark:border-[#C9A84C] dark:text-[#C9A84C] dark:hover:bg-[#C9A84C] dark:hover:text-[#001B44]",
+      "outline": "bg-transparent border border-[#C9A84C] text-[#C9A84C] font-semibold px-8 py-4 rounded-none hover:bg-[#C9A84C] hover:text-[#001B44] transition-colors duration-300"
+    },
+    "cards": {
+      "light": "bg-[#FAF9F6] border border-[#E2E8F0] shadow-sm rounded-none p-8",
+      "dark": "bg-[#0f172a] border border-[#1e293b] rounded-none p-8",
+      "glass": "backdrop-blur-xl bg-[#001B44]/70 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.15)] rounded-none"
+    },
+    "inputs": {
+      "base": "bg-transparent border-b border-[#E2E8F0] focus:border-[#C9A84C] outline-none py-3 transition-colors rounded-none placeholder:text-[#475569]/60 dark:border-[#1e293b] dark:focus:border-[#C9A84C]"
+    }
+  },
+  "motion": {
+    "timings": {
+      "fast": 0.2,
+      "base": 0.4,
+      "slow": 0.8
+    },
+    "easings": {
+      "smooth": [0.22, 1, 0.36, 1],
+      "bouncy": [0.68, -0.55, 0.26, 1.55]
+    },
+    "animations": {
+      "fade_in_up": {
+        "initial": { "opacity": 0, "y": 40 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.8, "ease": [0.22, 1, 0.36, 1] }
+      },
+      "stagger_children": {
+        "visible": {
+          "transition": { "staggerChildren": 0.1 }
+        }
+      }
+    }
+  },
+  "media": {
+    "hero_image": "https://images.pexels.com/photos/20499528/pexels-photo-20499528.jpeg",
+    "table_setting": "https://images.unsplash.com/photo-1536392706976-e486e2ba97af",
+    "floral_decor": "https://images.pexels.com/photos/16120229/pexels-photo-16120229.jpeg",
+    "corporate_event": "https://images.pexels.com/photos/35042459/pexels-photo-35042459.jpeg"
+  },
+  "testing": {
+    "attributes": {
+      "rule": "All interactive and key informational elements MUST include a data-testid attribute.",
+      "format": "kebab-case, role-based",
+      "examples": ["data-testid='hero-cta-button'", "data-testid='vendor-auth-modal'", "data-testid='faq-accordion-item'"]
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use Next.js 15 App Router structure with .js files (no .tsx).",
+    "Import Cormorant Garamond and Manrope fonts. Do NOT use Inter.",
+    "Implement Tailwind CSS extending the provided color variables and scale.",
+    "For the Root Layout, build a premium 'glassmorphism' Navbar (backdrop-blur-xl bg-[#001B44]/70) and a deep navy Footer.",
+    "The Hero section should use 'hero_image' from media as background, with a gradient overlay (bg-black/40 or bg-gradient-to-b from-[#001B44]/80 to-transparent) ensuring text contrast.",
+    "Bento Grid for 'How it Works': use an asymmetrical layout (e.g., spans of 2, 1, 1).",
+    "Use pure HTML + Tailwind for structural marketing layouts; heavily customize Shadcn UI for forms, Modals, and Accordions.",
+    "Favor sharp corners (rounded-none) over pill/rounded shapes to elevate the luxury editorial feel.",
+    "Include skeleton loaders, error, and empty states using the color palette.",
+    "Apply `data-testid` to all interactive components as per testing rules."
+  ]
+}

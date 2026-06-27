@@ -1,0 +1,31 @@
+id,name,serviceType,category,tier,price,priceType,location,rating,description,budgetCategory
+catering-indian-basic-1,Spice Delight,catering,indian,basic,800,per_plate,Mumbai,4.2,"Authentic Indian cuisine with a variety of regional specialties",basic
+catering-indian-standard-1,Royal Feast,catering,indian,standard,1200,per_plate,Mumbai,4.5,"Premium Indian dining experience with royal Mughlai flavors",standard
+catering-indian-premium-1,Taj Caterers,catering,indian,premium,2000,per_plate,Mumbai,4.8,"Luxury Indian catering with signature dishes and impeccable service",premium
+catering-continental-basic-1,Fresh Bites,catering,continental,basic,900,per_plate,Mumbai,4.1,"European cuisine with fresh ingredients and classic recipes",basic
+catering-continental-standard-1,Gourmet Selection,catering,continental,standard,1400,per_plate,Mumbai,4.4,"Fine continental dining with gourmet selections and elegant presentation",standard
+catering-continental-premium-1,Le Cuisine,catering,continental,premium,2200,per_plate,Mumbai,4.7,"Premium European catering with French culinary techniques and luxury ingredients",premium
+decor-traditional-basic-1,Heritage Decor,decor,traditional,basic,25000,fixed,Mumbai,4.0,"Traditional decor elements with cultural motifs and classic arrangements",basic
+decor-traditional-standard-1,Royal Decorations,decor,traditional,standard,45000,fixed,Mumbai,4.3,"Elegant traditional settings with premium materials and detailed craftsmanship",standard
+decor-traditional-premium-1,Maharaja Themes,decor,traditional,premium,75000,fixed,Mumbai,4.6,"Luxury traditional decor with royal themes and exquisite detailing",premium
+decor-modern-basic-1,Urban Style,decor,modern,basic,30000,fixed,Mumbai,4.1,"Contemporary decor with clean lines and minimalist approach",basic
+decor-modern-standard-1,Elegance Modern,decor,modern,standard,50000,fixed,Mumbai,4.4,"Sophisticated modern designs with premium materials and artistic elements",standard
+decor-modern-premium-1,Avant-Garde Decor,decor,modern,premium,80000,fixed,Mumbai,4.7,"Cutting-edge modern decor with innovative concepts and luxury materials",premium
+photography-wedding-basic-1,Capture Moments,photography,wedding,basic,35000,fixed,Mumbai,4.0,"Essential wedding photography coverage with key moments and standard editing",basic
+photography-wedding-standard-1,Wedding Stories,photography,wedding,standard,60000,fixed,Mumbai,4.4,"Comprehensive wedding photography with creative shots and premium editing",standard
+photography-wedding-premium-1,Luxury Lens,photography,wedding,premium,100000,fixed,Mumbai,4.8,"Exclusive wedding photography with artistic direction and luxury album options",premium
+photography-event-basic-1,Event Clicks,photography,event,basic,25000,fixed,Mumbai,4.1,"Standard event coverage with key moments and professional editing",basic
+photography-event-standard-1,Moment Masters,photography,event,standard,45000,fixed,Mumbai,4.5,"Premium event photography with creative angles and high-quality deliverables",standard
+photography-event-premium-1,Elite Imagery,photography,event,premium,75000,fixed,Mumbai,4.7,"Luxury event photography with artistic direction and exclusive presentation",premium
+entertainment-dj-basic-1,Beat Mix,entertainment,dj,basic,20000,fixed,Mumbai,4.0,"Standard DJ services with popular music selection and basic sound system",basic
+entertainment-dj-standard-1,Rhythm Masters,entertainment,dj,standard,35000,fixed,Mumbai,4.3,"Premium DJ experience with curated playlists and quality sound equipment",standard
+entertainment-dj-premium-1,Elite Beats,entertainment,dj,premium,60000,fixed,Mumbai,4.7,"Luxury DJ services with personalized music programming and top-tier sound system",premium
+entertainment-live-basic-1,Melody Band,entertainment,live,basic,30000,fixed,Mumbai,4.1,"Live music band with standard repertoire and professional performance",basic
+entertainment-live-standard-1,Harmony Group,entertainment,live,standard,50000,fixed,Mumbai,4.4,"Premium live music with diverse repertoire and engaging performance",standard
+entertainment-live-premium-1,Symphony Experience,entertainment,live,premium,80000,fixed,Mumbai,4.8,"Luxury live music ensemble with customized performances and exceptional talent",premium
+other-decor-basic-1,Floral Basics,other,decor,basic,15000,fixed,Mumbai,4.0,"Essential floral arrangements with seasonal flowers and standard designs",basic
+other-decor-standard-1,Bloom Elegance,other,decor,standard,30000,fixed,Mumbai,4.3,"Premium floral designs with exotic flowers and artistic arrangements",standard
+other-decor-premium-1,Luxury Botanicals,other,decor,premium,50000,fixed,Mumbai,4.6,"Exclusive floral concepts with rare flowers and luxury presentation",premium
+other-lighting-basic-1,Basic Lights,other,lighting,basic,20000,fixed,Mumbai,4.1,"Standard lighting setup with essential coverage and basic effects",basic
+other-lighting-standard-1,Illumination Pro,other,lighting,standard,40000,fixed,Mumbai,4.4,"Premium lighting design with mood effects and architectural highlights",standard
+other-lighting-premium-1,Light Artistry,other,lighting,premium,65000,fixed,Mumbai,4.7,"Artistic lighting concepts with custom designs and premium equipment",premium

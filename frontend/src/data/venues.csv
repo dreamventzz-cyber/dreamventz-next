@@ -1,0 +1,28 @@
+id,name,type,capacity,pricePerHour,location,amenities,cateringInclusive,minSpend,budgetCategory
+taj-mumbai,Taj Mumbai,hotel,500,75000,Mumbai,"ac,parking,wifi,stage,lighting,kitchen",true,200000,premium
+leela-palace,The Leela Palace,hotel,800,95000,Mumbai,"ac,parking,wifi,stage,lighting,kitchen",true,250000,premium
+royal-garden,Royal Garden Resort,lawn,350,60000,Mumbai,"parking,wifi,stage,lighting",false,0,standard
+sheraton-grand,Sheraton Grand,hotel,300,50000,Mumbai,"ac,parking,wifi,stage,lighting",true,150000,standard
+conrad,Conrad Mumbai,hotel,400,65000,Mumbai,"ac,parking,wifi,stage,lighting,kitchen",true,180000,premium
+convention-center,Mumbai Convention Centre,banquet,500,45000,Mumbai,"ac,parking,wifi,stage,lighting",false,0,standard
+novotel,Novotel,hotel,150,35000,Mumbai,"ac,parking,wifi,stage,lighting",true,100000,standard
+club-house,The Club House,banquet,200,30000,Mumbai,"ac,parking,wifi,stage",false,0,basic
+beach-resort,Beach Resort,beach,100,25000,Mumbai,"parking,wifi,stage",false,0,basic
+open-grounds,Open Grounds,lawn,5000,50000,Mumbai,"parking,stage,lighting",false,0,standard
+stadium,Mumbai Stadium,lawn,10000,75000,Mumbai,"parking,stage,lighting",false,0,premium
+amphitheatre,City Amphitheatre,lawn,2000,40000,Mumbai,"parking,wifi,stage,lighting",false,0,standard
+holiday-inn,Holiday Inn,hotel,250,40000,Navi Mumbai,"ac,parking,wifi,stage",true,120000,standard
+garden-banquet,Garden Banquet,banquet,300,35000,Navi Mumbai,"ac,parking,wifi,stage,lighting",false,0,standard
+seaside-resort,Seaside Resort,beach,150,30000,Navi Mumbai,"parking,wifi,stage",false,0,basic
+royal-palace,Royal Palace,hotel,600,85000,Delhi,"ac,parking,wifi,stage,lighting,kitchen",true,220000,premium
+delhi-convention,Delhi Convention Center,banquet,700,70000,Delhi,"ac,parking,wifi,stage,lighting",false,0,premium
+garden-view,Garden View,lawn,400,55000,Delhi,"parking,wifi,stage,lighting",false,0,standard
+bangalore-marriott,Bangalore Marriott,hotel,450,80000,Bangalore,"ac,parking,wifi,stage,lighting,kitchen",true,200000,premium
+tech-park-hall,Tech Park Hall,banquet,350,45000,Bangalore,"ac,parking,wifi,stage,lighting",false,0,standard
+green-meadows,Green Meadows,lawn,300,40000,Bangalore,"parking,wifi,stage",false,0,standard
+chennai-hyatt,Chennai Hyatt,hotel,400,75000,Chennai,"ac,parking,wifi,stage,lighting,kitchen",true,190000,premium
+beach-front,Beach Front,beach,200,35000,Chennai,"parking,wifi,stage",false,0,basic
+city-hall,City Hall,banquet,350,50000,Chennai,"ac,parking,wifi,stage,lighting",false,0,standard
+pune-marriott,Pune Marriott,hotel,350,70000,Pune,"ac,parking,wifi,stage,lighting,kitchen",true,180000,premium
+pune-gardens,Pune Gardens,lawn,250,45000,Pune,"parking,wifi,stage,lighting",false,0,standard
+heritage-hall,Heritage Hall,banquet,300,40000,Pune,"ac,parking,wifi,stage",false,0,standard
